@@ -1,0 +1,22 @@
+# Environment Secrets
+config/.env
+.env
+*.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# Docker
+.docker/
+
+# OS related
+.DS_Store
+Thumbs.db
+venv_linux/
